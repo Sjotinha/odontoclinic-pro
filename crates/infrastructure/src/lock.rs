@@ -2,7 +2,18 @@
 //! e ejeção segura de mídia removível.
 
 use odontoclinic_shared::error::{codes, AppError, AppResult};
-use std::path::{Path, PathBuf};
+use std::path::Path;
+
+// ---------------------------------------------------------------------------
+// Resultado da tentativa de ejeção (compartilhado entre Windows e fallback)
+// ---------------------------------------------------------------------------
+
+#[derive(Debug, Clone)]
+pub struct EjectOutcome {
+    pub attempted: bool,
+    pub ejected: bool,
+    pub message: String,
+}
 
 // ---------------------------------------------------------------------------
 // Instância única
@@ -13,6 +24,7 @@ mod imp {
     use super::*;
     use sha2::{Digest, Sha256};
     use std::fs;
+    use std::path::PathBuf;
     use std::ptr;
     use windows_sys::core::PCWSTR;
     use windows_sys::Win32::Foundation::{CloseHandle, GetLastError, HANDLE};
@@ -141,13 +153,6 @@ mod imp {
     const DRIVE_REMOVABLE: u32 = 2;
     const DRIVE_REMOTE: u32 = 4;
     const DRIVE_CDROM: u32 = 5;
-
-    #[derive(Debug, Clone)]
-    pub struct EjectOutcome {
-        pub attempted: bool,
-        pub ejected: bool,
-        pub message: String,
-    }
 
     /// Tenta ejetar com segurança o volume que contém `path`. Em discos fixos, apenas informa.
     pub fn eject_volume(path: &Path) -> EjectOutcome {
@@ -319,7 +324,7 @@ mod imp {
     }
 }
 
-pub use imp::{configure_webview2_fixed_runtime, eject_volume, show_error_box, EjectOutcome, InstanceLock};
+pub use imp::{configure_webview2_fixed_runtime, eject_volume, show_error_box, InstanceLock};
 
 #[cfg(test)]
 mod tests {
