@@ -1,0 +1,1620 @@
+{
+ "version": 2,
+ "source": "OdontoClinic Pro — catálogo anatômico paramétrico dos 52 dentes (proporções baseadas no odontograma anatômico do Manual do Prontuário do Paciente — CFO, 2026)",
+ "viewBox": {
+  "width": 64,
+  "height": 100,
+  "centerX": 32,
+  "occlusalCenterY": 50
+ },
+ "teeth": {
+  "18": {
+   "code": "18",
+   "name": "Terceiro Molar Superior Direito",
+   "short": "Terceiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 8,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 23.0,
+    "h": 20.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 5.0,
+     "w": 7.0,
+     "length": 26.0,
+     "curve": 2.5
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -5.0,
+     "w": 7.0,
+     "length": 24.0,
+     "curve": 3.0
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 7.6,
+     "length": 29.0,
+     "curve": 1.5
+    }
+   ]
+  },
+  "17": {
+   "code": "17",
+   "name": "Segundo Molar Superior Direito",
+   "short": "Segundo Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 7,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 27.0,
+    "h": 23.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 6.2,
+     "w": 8.0,
+     "length": 35.0,
+     "curve": 2.0
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -6.2,
+     "w": 8.0,
+     "length": 33.0,
+     "curve": 3.0
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 8.6,
+     "length": 40.0,
+     "curve": 1.2
+    }
+   ]
+  },
+  "16": {
+   "code": "16",
+   "name": "Primeiro Molar Superior Direito",
+   "short": "Primeiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 6,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 30.0,
+    "h": 24.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 7.2,
+     "w": 8.6,
+     "length": 40.0,
+     "curve": 1.5
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -7.2,
+     "w": 8.6,
+     "length": 38.0,
+     "curve": 2.5
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 9.2,
+     "length": 46.0,
+     "curve": 1.0
+    }
+   ]
+  },
+  "15": {
+   "code": "15",
+   "name": "Segundo Pré-Molar Superior Direito",
+   "short": "Segundo Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 5,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 22.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 10.0,
+     "length": 40.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "14": {
+   "code": "14",
+   "name": "Primeiro Pré-Molar Superior Direito",
+   "short": "Primeiro Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 4,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 22.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_V",
+     "label": "Raiz vestibular",
+     "x": 1.6,
+     "w": 9.0,
+     "length": 36.0,
+     "curve": 1.5
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": -1.6,
+     "w": 8.5,
+     "length": 40.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "13": {
+   "code": "13",
+   "name": "Canino Superior Direito",
+   "short": "Canino",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 3,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "CANINE",
+   "crown": {
+    "w": 20.0,
+    "h": 28.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 10.0,
+     "length": 54.0,
+     "curve": 3.5
+    }
+   ]
+  },
+  "12": {
+   "code": "12",
+   "name": "Incisivo Lateral Superior Direito",
+   "short": "Incisivo Lateral",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 2,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 19.0,
+    "h": 25.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.5,
+     "length": 38.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "11": {
+   "code": "11",
+   "name": "Incisivo Central Superior Direito",
+   "short": "Incisivo Central",
+   "dentition": "PERMANENT",
+   "quadrant": 1,
+   "number": 1,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 23.0,
+    "h": 27.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 9.0,
+     "length": 40.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "21": {
+   "code": "21",
+   "name": "Incisivo Central Superior Esquerdo",
+   "short": "Incisivo Central",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 1,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 23.0,
+    "h": 27.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 9.0,
+     "length": 40.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "22": {
+   "code": "22",
+   "name": "Incisivo Lateral Superior Esquerdo",
+   "short": "Incisivo Lateral",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 2,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 19.0,
+    "h": 25.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.5,
+     "length": 38.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "23": {
+   "code": "23",
+   "name": "Canino Superior Esquerdo",
+   "short": "Canino",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 3,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "CANINE",
+   "crown": {
+    "w": 20.0,
+    "h": 28.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 10.0,
+     "length": 54.0,
+     "curve": 3.5
+    }
+   ]
+  },
+  "24": {
+   "code": "24",
+   "name": "Primeiro Pré-Molar Superior Esquerdo",
+   "short": "Primeiro Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 4,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 22.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_V",
+     "label": "Raiz vestibular",
+     "x": 1.6,
+     "w": 9.0,
+     "length": 36.0,
+     "curve": 1.5
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": -1.6,
+     "w": 8.5,
+     "length": 40.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "25": {
+   "code": "25",
+   "name": "Segundo Pré-Molar Superior Esquerdo",
+   "short": "Segundo Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 5,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 22.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 10.0,
+     "length": 40.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "26": {
+   "code": "26",
+   "name": "Primeiro Molar Superior Esquerdo",
+   "short": "Primeiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 6,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 30.0,
+    "h": 24.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 7.2,
+     "w": 8.6,
+     "length": 40.0,
+     "curve": 1.5
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -7.2,
+     "w": 8.6,
+     "length": 38.0,
+     "curve": 2.5
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 9.2,
+     "length": 46.0,
+     "curve": 1.0
+    }
+   ]
+  },
+  "27": {
+   "code": "27",
+   "name": "Segundo Molar Superior Esquerdo",
+   "short": "Segundo Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 7,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 27.0,
+    "h": 23.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 6.2,
+     "w": 8.0,
+     "length": 35.0,
+     "curve": 2.0
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -6.2,
+     "w": 8.0,
+     "length": 33.0,
+     "curve": 3.0
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 8.6,
+     "length": 40.0,
+     "curve": 1.2
+    }
+   ]
+  },
+  "28": {
+   "code": "28",
+   "name": "Terceiro Molar Superior Esquerdo",
+   "short": "Terceiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 2,
+   "number": 8,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 23.0,
+    "h": 20.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 5.0,
+     "w": 7.0,
+     "length": 26.0,
+     "curve": 2.5
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -5.0,
+     "w": 7.0,
+     "length": 24.0,
+     "curve": 3.0
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 7.6,
+     "length": 29.0,
+     "curve": 1.5
+    }
+   ]
+  },
+  "48": {
+   "code": "48",
+   "name": "Terceiro Molar Inferior Direito",
+   "short": "Terceiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 8,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 24.0,
+    "h": 20.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 4.2,
+     "w": 8.0,
+     "length": 23.0,
+     "curve": 2.5
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -4.2,
+     "w": 8.0,
+     "length": 23.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "47": {
+   "code": "47",
+   "name": "Segundo Molar Inferior Direito",
+   "short": "Segundo Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 7,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 28.0,
+    "h": 22.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 5.8,
+     "w": 9.0,
+     "length": 31.0,
+     "curve": 2.0
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -5.8,
+     "w": 9.0,
+     "length": 31.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "46": {
+   "code": "46",
+   "name": "Primeiro Molar Inferior Direito",
+   "short": "Primeiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 6,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 30.0,
+    "h": 23.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 6.8,
+     "w": 9.6,
+     "length": 36.0,
+     "curve": 1.5
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -6.8,
+     "w": 9.6,
+     "length": 36.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "45": {
+   "code": "45",
+   "name": "Segundo Pré-Molar Inferior Direito",
+   "short": "Segundo Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 5,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 20.0,
+    "h": 23.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.8,
+     "length": 40.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "44": {
+   "code": "44",
+   "name": "Primeiro Pré-Molar Inferior Direito",
+   "short": "Primeiro Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 4,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 19.0,
+    "h": 23.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.4,
+     "length": 39.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "43": {
+   "code": "43",
+   "name": "Canino Inferior Direito",
+   "short": "Canino",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 3,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "CANINE",
+   "crown": {
+    "w": 18.0,
+    "h": 28.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.6,
+     "length": 46.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "42": {
+   "code": "42",
+   "name": "Incisivo Lateral Inferior Direito",
+   "short": "Incisivo Lateral",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 2,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 16.0,
+    "h": 26.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 7.2,
+     "length": 36.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "41": {
+   "code": "41",
+   "name": "Incisivo Central Inferior Direito",
+   "short": "Incisivo Central",
+   "dentition": "PERMANENT",
+   "quadrant": 4,
+   "number": 1,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 14.0,
+    "h": 25.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.8,
+     "length": 34.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "31": {
+   "code": "31",
+   "name": "Incisivo Central Inferior Esquerdo",
+   "short": "Incisivo Central",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 1,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 14.0,
+    "h": 25.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.8,
+     "length": 34.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "32": {
+   "code": "32",
+   "name": "Incisivo Lateral Inferior Esquerdo",
+   "short": "Incisivo Lateral",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 2,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 16.0,
+    "h": 26.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 7.2,
+     "length": 36.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "33": {
+   "code": "33",
+   "name": "Canino Inferior Esquerdo",
+   "short": "Canino",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 3,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "CANINE",
+   "crown": {
+    "w": 18.0,
+    "h": 28.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.6,
+     "length": 46.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "34": {
+   "code": "34",
+   "name": "Primeiro Pré-Molar Inferior Esquerdo",
+   "short": "Primeiro Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 4,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 19.0,
+    "h": 23.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.4,
+     "length": 39.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "35": {
+   "code": "35",
+   "name": "Segundo Pré-Molar Inferior Esquerdo",
+   "short": "Segundo Pré-Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 5,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "PREMOLAR",
+   "crown": {
+    "w": 20.0,
+    "h": 23.0,
+    "shape": "premolar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 8.8,
+     "length": 40.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "36": {
+   "code": "36",
+   "name": "Primeiro Molar Inferior Esquerdo",
+   "short": "Primeiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 6,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 30.0,
+    "h": 23.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 6.8,
+     "w": 9.6,
+     "length": 36.0,
+     "curve": 1.5
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -6.8,
+     "w": 9.6,
+     "length": 36.0,
+     "curve": 2.5
+    }
+   ]
+  },
+  "37": {
+   "code": "37",
+   "name": "Segundo Molar Inferior Esquerdo",
+   "short": "Segundo Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 7,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 28.0,
+    "h": 22.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 5.8,
+     "w": 9.0,
+     "length": 31.0,
+     "curve": 2.0
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -5.8,
+     "w": 9.0,
+     "length": 31.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "38": {
+   "code": "38",
+   "name": "Terceiro Molar Inferior Esquerdo",
+   "short": "Terceiro Molar",
+   "dentition": "PERMANENT",
+   "quadrant": 3,
+   "number": 8,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 24.0,
+    "h": 20.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 4.2,
+     "w": 8.0,
+     "length": 23.0,
+     "curve": 2.5
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -4.2,
+     "w": 8.0,
+     "length": 23.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "55": {
+   "code": "55",
+   "name": "Segundo Molar Superior Direito (Decíduo)",
+   "short": "Segundo Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 5,
+   "number": 5,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 23.0,
+    "h": 18.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 5.8,
+     "w": 6.0,
+     "length": 26.0,
+     "curve": 5.0
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -5.8,
+     "w": 6.0,
+     "length": 25.0,
+     "curve": 6.0
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 6.4,
+     "length": 29.0,
+     "curve": 2.4
+    }
+   ]
+  },
+  "54": {
+   "code": "54",
+   "name": "Primeiro Molar Superior Direito (Decíduo)",
+   "short": "Primeiro Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 5,
+   "number": 4,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 17.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 5.2,
+     "w": 5.6,
+     "length": 25.0,
+     "curve": 4.5
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -5.2,
+     "w": 5.6,
+     "length": 24.0,
+     "curve": 5.5
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 6.0,
+     "length": 28.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "53": {
+   "code": "53",
+   "name": "Canino Superior Direito (Decíduo)",
+   "short": "Canino decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 5,
+   "number": 3,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "CANINE",
+   "crown": {
+    "w": 15.0,
+    "h": 19.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.4,
+     "length": 31.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "52": {
+   "code": "52",
+   "name": "Incisivo Lateral Superior Direito (Decíduo)",
+   "short": "Incisivo Lateral decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 5,
+   "number": 2,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 14.0,
+    "h": 17.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 5.6,
+     "length": 23.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "51": {
+   "code": "51",
+   "name": "Incisivo Central Superior Direito (Decíduo)",
+   "short": "Incisivo Central decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 5,
+   "number": 1,
+   "arch": "UPPER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 16.0,
+    "h": 18.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.0,
+     "length": 24.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "61": {
+   "code": "61",
+   "name": "Incisivo Central Superior Esquerdo (Decíduo)",
+   "short": "Incisivo Central decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 6,
+   "number": 1,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 16.0,
+    "h": 18.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.0,
+     "length": 24.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "62": {
+   "code": "62",
+   "name": "Incisivo Lateral Superior Esquerdo (Decíduo)",
+   "short": "Incisivo Lateral decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 6,
+   "number": 2,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 14.0,
+    "h": 17.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 5.6,
+     "length": 23.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "63": {
+   "code": "63",
+   "name": "Canino Superior Esquerdo (Decíduo)",
+   "short": "Canino decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 6,
+   "number": 3,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "CANINE",
+   "crown": {
+    "w": 15.0,
+    "h": 19.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.4,
+     "length": 31.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "64": {
+   "code": "64",
+   "name": "Primeiro Molar Superior Esquerdo (Decíduo)",
+   "short": "Primeiro Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 6,
+   "number": 4,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 17.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 5.2,
+     "w": 5.6,
+     "length": 25.0,
+     "curve": 4.5
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -5.2,
+     "w": 5.6,
+     "length": 24.0,
+     "curve": 5.5
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 6.0,
+     "length": 28.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "65": {
+   "code": "65",
+   "name": "Segundo Molar Superior Esquerdo (Decíduo)",
+   "short": "Segundo Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 6,
+   "number": 5,
+   "arch": "UPPER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 23.0,
+    "h": 18.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_MV",
+     "label": "Raiz mesiovestibular",
+     "x": 5.8,
+     "w": 6.0,
+     "length": 26.0,
+     "curve": 5.0
+    },
+    {
+     "id": "ROOT_DV",
+     "label": "Raiz distovestibular",
+     "x": -5.8,
+     "w": 6.0,
+     "length": 25.0,
+     "curve": 6.0
+    },
+    {
+     "id": "ROOT_P",
+     "label": "Raiz palatina",
+     "x": 0.0,
+     "w": 6.4,
+     "length": 29.0,
+     "curve": 2.4
+    }
+   ]
+  },
+  "85": {
+   "code": "85",
+   "name": "Segundo Molar Inferior Direito (Decíduo)",
+   "short": "Segundo Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 8,
+   "number": 5,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 23.0,
+    "h": 17.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 5.8,
+     "w": 6.4,
+     "length": 27.0,
+     "curve": 5.5
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -5.8,
+     "w": 6.4,
+     "length": 27.0,
+     "curve": 6.5
+    }
+   ]
+  },
+  "84": {
+   "code": "84",
+   "name": "Primeiro Molar Inferior Direito (Decíduo)",
+   "short": "Primeiro Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 8,
+   "number": 4,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 16.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 5.2,
+     "w": 6.0,
+     "length": 26.0,
+     "curve": 5.0
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -5.2,
+     "w": 6.0,
+     "length": 26.0,
+     "curve": 6.0
+    }
+   ]
+  },
+  "83": {
+   "code": "83",
+   "name": "Canino Inferior Direito (Decíduo)",
+   "short": "Canino decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 8,
+   "number": 3,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "CANINE",
+   "crown": {
+    "w": 14.0,
+    "h": 18.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.0,
+     "length": 29.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "82": {
+   "code": "82",
+   "name": "Incisivo Lateral Inferior Direito (Decíduo)",
+   "short": "Incisivo Lateral decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 8,
+   "number": 2,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 13.0,
+    "h": 17.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 5.4,
+     "length": 23.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "81": {
+   "code": "81",
+   "name": "Incisivo Central Inferior Direito (Decíduo)",
+   "short": "Incisivo Central decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 8,
+   "number": 1,
+   "arch": "LOWER",
+   "side": "RIGHT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 12.0,
+    "h": 17.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 5.2,
+     "length": 23.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "71": {
+   "code": "71",
+   "name": "Incisivo Central Inferior Esquerdo (Decíduo)",
+   "short": "Incisivo Central decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 7,
+   "number": 1,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 12.0,
+    "h": 17.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 5.2,
+     "length": 23.0,
+     "curve": 2.0
+    }
+   ]
+  },
+  "72": {
+   "code": "72",
+   "name": "Incisivo Lateral Inferior Esquerdo (Decíduo)",
+   "short": "Incisivo Lateral decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 7,
+   "number": 2,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "INCISOR",
+   "crown": {
+    "w": 13.0,
+    "h": 17.0,
+    "shape": "incisor"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 5.4,
+     "length": 23.0,
+     "curve": 2.2
+    }
+   ]
+  },
+  "73": {
+   "code": "73",
+   "name": "Canino Inferior Esquerdo (Decíduo)",
+   "short": "Canino decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 7,
+   "number": 3,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "CANINE",
+   "crown": {
+    "w": 14.0,
+    "h": 18.0,
+    "shape": "canine"
+   },
+   "roots": [
+    {
+     "id": "ROOT_ALL",
+     "label": "Raiz única",
+     "x": 0.0,
+     "w": 6.0,
+     "length": 29.0,
+     "curve": 3.0
+    }
+   ]
+  },
+  "74": {
+   "code": "74",
+   "name": "Primeiro Molar Inferior Esquerdo (Decíduo)",
+   "short": "Primeiro Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 7,
+   "number": 4,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 21.0,
+    "h": 16.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 5.2,
+     "w": 6.0,
+     "length": 26.0,
+     "curve": 5.0
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -5.2,
+     "w": 6.0,
+     "length": 26.0,
+     "curve": 6.0
+    }
+   ]
+  },
+  "75": {
+   "code": "75",
+   "name": "Segundo Molar Inferior Esquerdo (Decíduo)",
+   "short": "Segundo Molar decíduo",
+   "dentition": "DECIDUOUS",
+   "quadrant": 7,
+   "number": 5,
+   "arch": "LOWER",
+   "side": "LEFT",
+   "group": "MOLAR",
+   "crown": {
+    "w": 23.0,
+    "h": 17.0,
+    "shape": "molar"
+   },
+   "roots": [
+    {
+     "id": "ROOT_M",
+     "label": "Raiz mesial",
+     "x": 5.8,
+     "w": 6.4,
+     "length": 27.0,
+     "curve": 5.5
+    },
+    {
+     "id": "ROOT_D",
+     "label": "Raiz distal",
+     "x": -5.8,
+     "w": 6.4,
+     "length": 27.0,
+     "curve": 6.5
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,140 @@
+name: "🐞 Relatar um bug"
+description: "Informe um problema reproduzível no aplicativo, no backend, nos PDFs ou na documentação."
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Privacidade primeiro — leia antes de enviar!**
+        > Este é um projeto aberto. **Nunca** inclua dados reais de pacientes (nomes, CPF, RG, telefone, e-mail, endereço, fotos, exames, prontuários ou PDFs gerados com dados reais), senhas, códigos de recuperação, bancos de dados, `vault.json`, backups ou tokens.
+        > Reproduza o problema com **dados fictícios** (ex.: `Maria da Silva`, `paciente@exemplo.com`).
+        > **Vulnerabilidades de segurança não devem ser relatadas aqui** — siga o [SECURITY.md](../../SECURITY.md) e use o canal privado do GitHub.
+
+  - type: textarea
+    id: descricao
+    attributes:
+      label: "Descrição do problema"
+      description: "O que aconteceu? Descreva de forma objetiva, sem dados reais de pacientes."
+      placeholder: "Ex.: Ao gerar o PDF de Contrato em 2 vias, o rodapé da segunda página não mostra as rubricas."
+    validations:
+      required: true
+
+  - type: textarea
+    id: passos
+    attributes:
+      label: "Passos para reproduzir"
+      description: "Liste o caminho exato, começando do estado inicial (app recém-instalado, tela X, etc.)."
+      placeholder: |
+        1. Abra o app com uma instalação nova (dados fictícios)
+        2. Vá em Prontuário → selecione o paciente fictício → Orçamentos
+        3. ...
+        4. Observe o erro
+    validations:
+      required: true
+
+  - type: textarea
+    id: esperado
+    attributes:
+      label: "Resultado esperado"
+      placeholder: "Descreva o que deveria acontecer."
+    validations:
+      required: true
+
+  - type: textarea
+    id: obtido
+    attributes:
+      label: "Resultado obtido"
+      description: "Inclua a mensagem de erro ou o comportamento observado. Se houver print, anexe — **sem dados reais**."
+      placeholder: "Ex.: O PDF é gerado, mas a página 2 fica em branco."
+    validations:
+      required: true
+
+  - type: input
+    id: versao
+    attributes:
+      label: "Versão do OdontoClinic Pro"
+      description: "Aparece no rodapé da barra lateral ou em Configurações."
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: so
+    attributes:
+      label: "Sistema operacional"
+      options:
+        - "Windows 11"
+        - "Windows 10"
+        - "Linux (informe a distribuição na descrição)"
+        - "macOS (informe a versão na descrição)"
+        - "Outro"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: execucao
+    attributes:
+      label: "Como o app está sendo executado?"
+      options:
+        - "Executável portátil (pasta dist-portable / pendrive)"
+        - "Build de desenvolvimento (npm run tauri dev)"
+        - "Build release local (cargo build --release)"
+        - "Não sei informar"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: modulo
+    attributes:
+      label: "Módulo ou área afetada"
+      multiple: true
+      options:
+        - "Acesso / login / bloqueio / recuperação"
+        - "Painel e Aparência"
+        - "Agenda"
+        - "Pacientes e alertas"
+        - "Prontuário (anamnese, evolução, exames, CFO)"
+        - "Odontograma"
+        - "Orçamentos"
+        - "Documentos e artes de PDF (estúdio)"
+        - "Financeiro, caixa, comissões e estoque"
+        - "Backup, restauração e remoção segura"
+        - "Configurações da clínica / dentistas / cadeiras / usuários"
+        - "Build, instalador ou CI"
+        - "Documentação"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs ou mensagens relevantes (opcional)"
+      description: "Cole apenas trechos de `logs/app-AAAA-MM-DD.log` ou mensagens da tela. **Revise e remova qualquer dado pessoal, caminho com nome de usuário, token ou nome de paciente.**"
+      render: text
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frequencia
+    attributes:
+      label: "Frequência do problema"
+      options:
+        - "Sempre reproduz"
+        - "Às vezes"
+        - "Aconteceu uma vez"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacidade
+    attributes:
+      label: "Confirmações obrigatórias"
+      options:
+        - label: "Li o SECURITY.md e entendo que vulnerabilidades de segurança não devem ser relatadas em Issues públicas."
+          required: true
+        - label: "Confirmo que este relato NÃO contém dados reais de pacientes, senhas, códigos de recuperação, chaves, bancos ou backups."
+          required: true
+        - label: "Pesquisei nas Issues existentes e não encontrei um relato igual."
+          required: false

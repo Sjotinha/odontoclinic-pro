@@ -1,0 +1,98 @@
+name: "💡 Sugestão de funcionalidade / melhoria técnica"
+description: "Proponha uma nova funcionalidade, melhoria de usabilidade, refatoração, teste ou documentação."
+title: "[Sugestão]: "
+labels: ["enhancement"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > Obrigado por contribuir! **Não inclua dados reais de pacientes, credenciais, bancos, backups ou PDFs reais** nesta Issue.
+        > Se a sua sugestão é sobre um fluxo clínico ou de recepção, prefira o formulário **Sugestão de dentista / recepcionista / conformidade CFO**.
+        > Para vulnerabilidades, use o canal privado descrito no [SECURITY.md](../../SECURITY.md).
+
+  - type: textarea
+    id: problema
+    attributes:
+      label: "Qual problema ou necessidade você quer resolver?"
+      description: "Descreva a situação atual e por que ela é limitante. Evite exemplos com dados reais."
+      placeholder: "Ex.: Na recepção, preciso confirmar rapidamente quais pacientes chegaram e quem já está em atendimento."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solucao
+    attributes:
+      label: "Solução proposta"
+      description: "Como a funcionalidade ou melhoria deveria funcionar na sua visão? Inclua detalhes de interface, comportamento ou regras se ajudar."
+      placeholder: "Ex.: Adicionar um filtro por situação na agenda e um contador de pacientes aguardando."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: "Alternativas consideradas (opcional)"
+      placeholder: "Ex.: Hoje uso a busca por paciente; um contador dedicado evitaria trocar de tela."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Área do projeto"
+      options:
+        - "Frontend (React/TS/Vite/Tailwind)"
+        - "Backend Rust (casos de uso/domínio)"
+        - "Tauri / IPC / empacotamento"
+        - "Banco de dados / migrações (SQLite/Postgres)"
+        - "PDFs e estúdio de artes"
+        - "Segurança / RBAC / LGPD"
+        - "Testes / CI / qualidade"
+        - "Documentação / comunidade"
+        - "Outra / não sei"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: perfil
+    attributes:
+      label: "Seu perfil principal"
+      options:
+        - "Desenvolvedor(a)"
+        - "Designer / UX"
+        - "Cirurgião-dentista"
+        - "Recepcionista / gestor(a) de clínica"
+        - "Estudante / pesquisador(a)"
+        - "Outro"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: disposicao
+    attributes:
+      label: "Você tem interesse em contribuir com a implementação?"
+      options:
+        - "Sim, posso abrir um Pull Request"
+        - "Sim, posso ajudar nos testes ou na revisão"
+        - "Não, apenas sugestão"
+    validations:
+      required: true
+
+  - type: textarea
+    id: contexto
+    attributes:
+      label: "Contexto adicional (opcional)"
+      description: "Referências, esboços, links públicos. Não anexe material protegido por direitos autorais nem dados reais."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: "Confirmações"
+      options:
+        - label: "Confirmo que esta Issue não contém dados reais de pacientes, senhas, tokens, bancos ou backups."
+          required: true
+        - label: "Entendo que o OdontoClinic Pro é um projeto comunitário em desenvolvimento e que sugestões são avaliadas conforme prioridade e regras arquiteturais do CONTRIBUTING.md."
+          required: true

@@ -1,0 +1,125 @@
+name: "🦷 Sugestão de dentista / recepcionista / conformidade CFO"
+description: "Relate um fluxo real de clínica, sugira uma melhoria ergonômica ou aponte um ajuste de conformidade (CFO, LGPD, Anvisa)."
+title: "[Clínico/CFO]: "
+labels: ["clinica", "cfo"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Sua rotina importa — e a privacidade dos pacientes vem primeiro.**
+        > Descreva o fluxo com **dados fictícios ou totalmente anonimizados**. Não inclua nomes, CPF, telefones, endereços, fotos, exames, prontuários ou PDFs reais.
+        > Se for uma falha de segurança, **não** use este formulário: siga o [SECURITY.md](../../SECURITY.md).
+        > Este formulário não substitui parecer jurídico nem consultoria regulatória; é um canal para a comunidade melhorar o software.
+
+  - type: dropdown
+    id: perfil
+    attributes:
+      label: "Qual é o seu perfil?"
+      options:
+        - "Cirurgião-dentista"
+        - "Recepcionista / secretária(o)"
+        - "Gestor(a) / proprietário(a) de clínica"
+        - "Responsável técnica(o) / RT"
+        - "Estudante ou docente de Odontologia"
+        - "Outro profissional da saúde"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: "Tipo de contribuição"
+      options:
+        - "Sugestão de melhoria em um fluxo de trabalho"
+        - "Dúvida sobre como o sistema atende um requisito"
+        - "Possível ajuste de conformidade (CFO / LGPD / Anvisa)"
+        - "Revisão de texto, termo ou modelo de documento"
+        - "Relato de dificuldade de uso (usabilidade)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: fluxo
+    attributes:
+      label: "Qual área do sistema a sua contribuição envolve?"
+      multiple: true
+      options:
+        - "Recepção, cadastro de pacientes e alertas"
+        - "Agenda e sala de espera"
+        - "Anamnese e ficha clínica"
+        - "Odontograma"
+        - "Orçamento / plano de tratamento"
+        - "Evolução clínica"
+        - "Receitas e controle especial"
+        - "Atestados, declarações e encaminhamentos"
+        - "Contrato, TCLE e termos"
+        - "Notificação de Receita B e talonário SNCR"
+        - "Cópia de prontuário, retenção e LGPD"
+        - "Artes e modelos de PDF / identidade visual"
+        - "Financeiro, caixa e recibos"
+        - "Outra"
+    validations:
+      required: true
+
+  - type: textarea
+    id: fluxo_real
+    attributes:
+      label: "Descreva a rotina ou situação real"
+      description: "Conte como o trabalho acontece hoje na clínica, passo a passo. Use dados fictícios ou genéricos (ex.: 'paciente adulto com alergia a penicilina')."
+      placeholder: |
+        Ex.: Na recepção, quando o paciente chega, confirmo a consulta, sinalizo que está aguardando e aviso a dentista. Hoje preciso...
+    validations:
+      required: true
+
+  - type: textarea
+    id: situacao_atual
+    attributes:
+      label: "O que acontece hoje no sistema?"
+      description: "Se possível, diga onde na interface e o que atrapalha ou dificulta."
+    validations:
+      required: false
+
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: "Sugestão ou resultado esperado"
+      description: "O que tornaria o fluxo mais seguro, claro, rápido ou aderente à norma?"
+      placeholder: "Ex.: Um botão 'Paciente chegou' que mova a consulta para 'Aguardando' e mostre o tempo de espera."
+    validations:
+      required: true
+
+  - type: input
+    id: referencia
+    attributes:
+      label: "Referência normativa (opcional)"
+      description: "Resolução, artigo ou guia oficial (ex.: Resolução CFO, LGPD art. 16, orientação da Anvisa). Não copie documentos protegidos."
+      placeholder: "Ex.: Manual do Prontuário do Paciente (CFO) — capítulo sobre anamnese"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: impacto
+    attributes:
+      label: "Impacto percebido"
+      options:
+        - "Segurança do paciente / conformidade"
+        - "Agilidade do atendimento"
+        - "Clareza dos documentos"
+        - "Experiência do paciente"
+        - "Organização financeira"
+        - "Outro"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmacoes
+    attributes:
+      label: "Confirmações obrigatórias"
+      options:
+        - label: "Confirmo que NÃO incluí dados reais de pacientes, fotos, exames, prontuários, PDFs, senhas ou dados de clínicas reais."
+          required: true
+        - label: "Entendo que o OdontoClinic Pro é um software em desenvolvimento comunitário e que a sugestão será avaliada por mantenedores e pela comunidade, sem garantia de prazo ou de substituição de consultoria jurídica/regulatória."
+          required: true
+        - label: "Se a sugestão envolve norma regulatória, descrevi a referência que conheço (não copiei materiais protegidos)."
+          required: false

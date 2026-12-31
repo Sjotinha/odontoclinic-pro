@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🔒 Relatar vulnerabilidade de segurança (privado)"
+    url: "https://github.com/Sjotinha/odontoclinic-pro/security/advisories/new"
+    about: "Não abra Issues públicas para falhas de segurança. Use o relato privado do GitHub Security Advisories e leia o SECURITY.md."
+  - name: "💬 Dúvidas e discussões da comunidade"
+    url: "https://github.com/Sjotinha/odontoclinic-pro/discussions"
+    about: "Perguntas gerais, ideias em aberto e troca de experiências entre devs, dentistas e recepcionistas."
+  - name: "📖 Guia de contribuição"
+    url: "https://github.com/Sjotinha/odontoclinic-pro/blob/main/CONTRIBUTING.md"
+    about: "Como preparar o ambiente, regras arquiteturais, padrão de commits e como contribuir sem programar."

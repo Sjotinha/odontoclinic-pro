@@ -1,0 +1,36 @@
+[package]
+name = "odontoclinic-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[lib]
+name = "odontoclinic_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "OdontoClinicPro"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+# Embute o frontend compilado (dist) no executável — usado no build portátil.
+# Sem esta feature o binário roda em modo de desenvolvimento e tenta abrir http://localhost:1420.
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+parking_lot.workspace = true
+tracing.workspace = true
+odontoclinic-domain = { path = "../../../crates/domain" }
+odontoclinic-application = { path = "../../../crates/application" }
+odontoclinic-infrastructure = { path = "../../../crates/infrastructure" }
+odontoclinic-shared = { path = "../../../crates/shared" }

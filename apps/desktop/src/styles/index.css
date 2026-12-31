@@ -1,0 +1,615 @@
+@import "tailwindcss";
+
+/* ===========================================================================
+   OdontoClinic Pro — Design System (Fase 2)
+   Tokens dinâmicos por <html data-theme data-palette data-font data-density
+   data-radius data-motion>. Paletas: 6 nomeadas + personalizada (cores do
+   usuário validadas em contraste WCAG pelo backend).
+   =========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Superfícies e texto — Azul Clínico (claro, padrão) */
+  --bg: #f3f5fa;
+  --bg-glow-1: rgba(37, 99, 235, 0.1);
+  --bg-glow-2: rgba(15, 118, 110, 0.1);
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --surface-3: #eef2f8;
+  --border: #e3e8f0;
+  --border-strong: #cbd5e1;
+  --ink: #0f172a;
+  --ink-soft: #334155;
+  --muted: #64748b;
+
+  /* Cores de marca (contraste ≥ 4,5:1 sobre #FFFFFF para texto) */
+  --primary: #2563eb;
+  --primary-600: #1d4ed8;
+  --primary-50: #eff6ff;
+  --on-primary: #ffffff;
+  --accent: #0f766e;
+  --accent-600: #115e59;
+  --accent-50: #f0fdfa;
+  --ring: rgba(37, 99, 235, 0.35);
+
+  /* Semânticas */
+  --danger: #dc2626;
+  --danger-600: #b91c1c;
+  --danger-50: #fef2f2;
+  --danger-border: #fecaca;
+  --success: #059669;
+  --success-50: #ecfdf5;
+  --warning: #b45309;
+  --warning-50: #fffbeb;
+  --warning-border: #fde68a;
+
+  /* Odontograma anatômico (esmalte/raiz adaptados ao tema) */
+  --od-enamel-1: #ffffff;
+  --od-enamel-2: #edf1f6;
+  --od-enamel-stroke: #3f4a57;
+  --od-root-1: #fdf8f1;
+  --od-root-2: #eedfca;
+  --od-root-stroke: #6b5a48;
+  --od-ghost: #94a3b8;
+  --od-chart-bg: #f8fafc;
+
+  /* Painel de marca (login/wizard) */
+  --brand-1: #1e3a8a;
+  --brand-2: #1d4ed8;
+  --brand-3: #0f766e;
+
+  /* Geometria, densidade e sombras */
+  --radius: 18px;
+  --r-sm: 12px;
+  --radius-control: 12px;
+  --field-h: 44px;
+  --btn-h-sm: 32px;
+  --btn-h-md: 40px;
+  --btn-h-lg: 44px;
+  --page-pad: 24px;
+  --row-py: 10px;
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 18px 40px -24px rgba(15, 23, 42, 0.25);
+  --shadow-pop: 0 24px 64px -20px rgba(15, 23, 42, 0.35);
+  --app-font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+   Tema escuro — Azul Clínico (padrão)
+   --------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a1020;
+  --bg-glow-1: rgba(59, 130, 246, 0.16);
+  --bg-glow-2: rgba(20, 184, 166, 0.12);
+  --surface: #111a2e;
+  --surface-2: #16213a;
+  --surface-3: #1d2a45;
+  --border: #22304c;
+  --border-strong: #33456b;
+  --ink: #f1f5f9;
+  --ink-soft: #cbd5e1;
+  --muted: #94a3b8;
+  --primary: #60a5fa;
+  --primary-600: #3b82f6;
+  --primary-50: rgba(59, 130, 246, 0.14);
+  --on-primary: #06101f;
+  --accent: #2dd4bf;
+  --accent-600: #14b8a6;
+  --accent-50: rgba(45, 212, 191, 0.12);
+  --danger: #f87171;
+  --danger-600: #ef4444;
+  --danger-50: rgba(248, 113, 113, 0.12);
+  --danger-border: rgba(248, 113, 113, 0.35);
+  --success: #34d399;
+  --success-50: rgba(52, 211, 153, 0.12);
+  --warning: #fbbf24;
+  --warning-50: rgba(251, 191, 36, 0.12);
+  --warning-border: rgba(251, 191, 36, 0.35);
+  --od-enamel-1: #e8eef7;
+  --od-enamel-2: #bfcde0;
+  --od-enamel-stroke: #1e293b;
+  --od-root-1: #f0e5d4;
+  --od-root-2: #cdb99f;
+  --od-root-stroke: #4a3b2c;
+  --od-ghost: #64748b;
+  --od-chart-bg: #0d1628;
+  --ring: rgba(96, 165, 250, 0.4);
+  --brand-1: #172554;
+  --brand-2: #1d4ed8;
+  --brand-3: #0f766e;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 18px 40px -24px rgba(0, 0, 0, 0.6);
+  --shadow-pop: 0 24px 64px -20px rgba(0, 0, 0, 0.7);
+}
+
+/* ---------------------------------------------------------------------------
+   Verde Saúde
+   --------------------------------------------------------------------------- */
+[data-palette="verde-saude"] {
+  --bg: #f2f7f4;
+  --bg-glow-1: rgba(5, 150, 105, 0.1);
+  --bg-glow-2: rgba(13, 148, 136, 0.1);
+  --primary: #047857;
+  --primary-600: #065f46;
+  --primary-50: #ecfdf5;
+  --on-primary: #ffffff;
+  --accent: #0f766e;
+  --accent-600: #115e59;
+  --accent-50: #f0fdfa;
+  --ring: rgba(4, 120, 87, 0.32);
+  --brand-1: #064e3b;
+  --brand-2: #047857;
+  --brand-3: #0f766e;
+}
+[data-theme="dark"][data-palette="verde-saude"] {
+  --bg: #071510;
+  --bg-glow-1: rgba(52, 211, 153, 0.14);
+  --bg-glow-2: rgba(45, 212, 191, 0.1);
+  --surface: #0e1f19;
+  --surface-2: #13291f;
+  --surface-3: #193428;
+  --border: #1f3d30;
+  --border-strong: #2b5341;
+  --ink: #f0fdf7;
+  --ink-soft: #c7e5d6;
+  --muted: #8fb5a1;
+  --primary: #34d399;
+  --primary-600: #10b981;
+  --primary-50: rgba(52, 211, 153, 0.14);
+  --on-primary: #052e1e;
+  --accent: #2dd4bf;
+  --accent-600: #14b8a6;
+  --accent-50: rgba(45, 212, 191, 0.12);
+  --ring: rgba(52, 211, 153, 0.4);
+  --brand-1: #052e1e;
+  --brand-2: #047857;
+  --brand-3: #0f766e;
+}
+
+/* ---------------------------------------------------------------------------
+   Roxo Bem-estar
+   --------------------------------------------------------------------------- */
+[data-palette="roxo-bemestar"] {
+  --bg: #f6f4fb;
+  --bg-glow-1: rgba(109, 40, 217, 0.1);
+  --bg-glow-2: rgba(190, 24, 93, 0.08);
+  --primary: #6d28d9;
+  --primary-600: #5b21b6;
+  --primary-50: #f5f3ff;
+  --on-primary: #ffffff;
+  --accent: #be185d;
+  --accent-600: #9d174d;
+  --accent-50: #fdf2f8;
+  --ring: rgba(109, 40, 217, 0.32);
+  --brand-1: #3b0764;
+  --brand-2: #6d28d9;
+  --brand-3: #9d174d;
+}
+[data-theme="dark"][data-palette="roxo-bemestar"] {
+  --bg: #0d0a1a;
+  --bg-glow-1: rgba(167, 139, 250, 0.16);
+  --bg-glow-2: rgba(244, 114, 182, 0.1);
+  --surface: #16122a;
+  --surface-2: #1d1736;
+  --surface-3: #251e45;
+  --border: #2c2452;
+  --border-strong: #3d3270;
+  --ink: #f5f3ff;
+  --ink-soft: #d6cff0;
+  --muted: #a79fc9;
+  --primary: #a78bfa;
+  --primary-600: #8b5cf6;
+  --primary-50: rgba(167, 139, 250, 0.14);
+  --on-primary: #140a2e;
+  --accent: #f472b6;
+  --accent-600: #ec4899;
+  --accent-50: rgba(244, 114, 182, 0.12);
+  --ring: rgba(167, 139, 250, 0.4);
+  --brand-1: #2e1065;
+  --brand-2: #6d28d9;
+  --brand-3: #9d174d;
+}
+
+/* ---------------------------------------------------------------------------
+   Coral Odonto
+   --------------------------------------------------------------------------- */
+[data-palette="coral-odonto"] {
+  --bg: #faf5f4;
+  --bg-glow-1: rgba(190, 18, 60, 0.09);
+  --bg-glow-2: rgba(194, 65, 12, 0.09);
+  --primary: #be123c;
+  --primary-600: #9f1239;
+  --primary-50: #fff1f2;
+  --on-primary: #ffffff;
+  --accent: #c2410c;
+  --accent-600: #9a3412;
+  --accent-50: #fff7ed;
+  --ring: rgba(190, 18, 60, 0.32);
+  --brand-1: #4c0519;
+  --brand-2: #be123c;
+  --brand-3: #9a3412;
+}
+[data-theme="dark"][data-palette="coral-odonto"] {
+  --bg: #170b0d;
+  --bg-glow-1: rgba(251, 113, 133, 0.15);
+  --bg-glow-2: rgba(251, 146, 60, 0.11);
+  --surface: #221215;
+  --surface-2: #2a171b;
+  --surface-3: #341d22;
+  --border: #3d2228;
+  --border-strong: #55303a;
+  --ink: #fff1f2;
+  --ink-soft: #f1cfd3;
+  --muted: #bf9a9f;
+  --primary: #fb7185;
+  --primary-600: #f43f5e;
+  --primary-50: rgba(251, 113, 133, 0.14);
+  --on-primary: #2a0710;
+  --accent: #fb923c;
+  --accent-600: #f97316;
+  --accent-50: rgba(251, 146, 60, 0.12);
+  --ring: rgba(251, 113, 133, 0.4);
+  --brand-1: #4c0519;
+  --brand-2: #be123c;
+  --brand-3: #9a3412;
+}
+
+/* ---------------------------------------------------------------------------
+   Grafite
+   --------------------------------------------------------------------------- */
+[data-palette="grafite"] {
+  --bg: #f4f5f7;
+  --bg-glow-1: rgba(31, 41, 55, 0.08);
+  --bg-glow-2: rgba(15, 118, 110, 0.08);
+  --primary: #1f2937;
+  --primary-600: #111827;
+  --primary-50: #f3f4f6;
+  --on-primary: #ffffff;
+  --accent: #0f766e;
+  --accent-600: #115e59;
+  --accent-50: #f0fdfa;
+  --ring: rgba(31, 41, 55, 0.3);
+  --brand-1: #0f172a;
+  --brand-2: #1f2937;
+  --brand-3: #0f766e;
+}
+[data-theme="dark"][data-palette="grafite"] {
+  --bg: #0b0d11;
+  --bg-glow-1: rgba(229, 231, 235, 0.08);
+  --bg-glow-2: rgba(45, 212, 191, 0.08);
+  --surface: #13161c;
+  --surface-2: #191d25;
+  --surface-3: #20252f;
+  --border: #262c38;
+  --border-strong: #364050;
+  --ink: #f3f4f6;
+  --ink-soft: #d1d5db;
+  --muted: #9ca3af;
+  --primary: #e5e7eb;
+  --primary-600: #d1d5db;
+  --primary-50: rgba(229, 231, 235, 0.12);
+  --on-primary: #111827;
+  --accent: #2dd4bf;
+  --accent-600: #14b8a6;
+  --accent-50: rgba(45, 212, 191, 0.12);
+  --ring: rgba(229, 231, 235, 0.36);
+  --brand-1: #0f172a;
+  --brand-2: #1f2937;
+  --brand-3: #0f766e;
+}
+
+/* ---------------------------------------------------------------------------
+   Areia
+   --------------------------------------------------------------------------- */
+[data-palette="areia"] {
+  --bg: #f7f4ee;
+  --bg-glow-1: rgba(180, 83, 9, 0.09);
+  --bg-glow-2: rgba(15, 118, 110, 0.08);
+  --surface: #fffdf9;
+  --surface-2: #f5f1e8;
+  --surface-3: #efe9dc;
+  --border: #e7dfcf;
+  --border-strong: #d6c9b2;
+  --ink: #1c1917;
+  --ink-soft: #44403c;
+  --muted: #78716c;
+  --primary: #b45309;
+  --primary-600: #92400e;
+  --primary-50: #fffbeb;
+  --on-primary: #ffffff;
+  --accent: #0f766e;
+  --accent-600: #115e59;
+  --accent-50: #f0fdfa;
+  --ring: rgba(180, 83, 9, 0.3);
+  --brand-1: #451a03;
+  --brand-2: #b45309;
+  --brand-3: #0f766e;
+}
+[data-theme="dark"][data-palette="areia"] {
+  --bg: #14110d;
+  --bg-glow-1: rgba(245, 158, 11, 0.12);
+  --bg-glow-2: rgba(45, 212, 191, 0.08);
+  --surface: #1d1914;
+  --surface-2: #25201a;
+  --surface-3: #2d2720;
+  --border: #342d24;
+  --border-strong: #4a4032;
+  --ink: #f5f0e8;
+  --ink-soft: #d6cdbf;
+  --muted: #a89d8c;
+  --primary: #f59e0b;
+  --primary-600: #d97706;
+  --primary-50: rgba(245, 158, 11, 0.14);
+  --on-primary: #231503;
+  --accent: #2dd4bf;
+  --accent-600: #14b8a6;
+  --accent-50: rgba(45, 212, 191, 0.12);
+  --ring: rgba(245, 158, 11, 0.36);
+  --brand-1: #451a03;
+  --brand-2: #b45309;
+  --brand-3: #0f766e;
+}
+
+/* ---------------------------------------------------------------------------
+   Personalizada — derivada das cores definidas pelo usuário (--custom-primary/accent)
+   --------------------------------------------------------------------------- */
+[data-palette="personalizada"] {
+  --bg: #f4f5f9;
+  --bg-glow-1: color-mix(in srgb, var(--custom-primary, #2563eb) 12%, transparent);
+  --bg-glow-2: color-mix(in srgb, var(--custom-accent, #0d9488) 11%, transparent);
+  --primary: var(--custom-primary, #2563eb);
+  --primary-600: color-mix(in srgb, var(--custom-primary, #2563eb) 85%, #000);
+  --primary-50: color-mix(in srgb, var(--custom-primary, #2563eb) 9%, #fff);
+  --on-primary: #ffffff;
+  --accent: var(--custom-accent, #0d9488);
+  --accent-600: color-mix(in srgb, var(--custom-accent, #0d9488) 84%, #000);
+  --accent-50: color-mix(in srgb, var(--custom-accent, #0d9488) 9%, #fff);
+  --ring: color-mix(in srgb, var(--custom-primary, #2563eb) 35%, transparent);
+  --brand-1: color-mix(in srgb, var(--custom-primary, #2563eb) 45%, #0f172a);
+  --brand-2: var(--custom-primary, #2563eb);
+  --brand-3: var(--custom-accent, #0d9488);
+}
+[data-theme="dark"][data-palette="personalizada"] {
+  --bg: #0a1020;
+  --bg-glow-1: color-mix(in srgb, var(--custom-primary, #2563eb) 22%, transparent);
+  --bg-glow-2: color-mix(in srgb, var(--custom-accent, #0d9488) 18%, transparent);
+  --primary: color-mix(in srgb, var(--custom-primary, #2563eb) 68%, #fff);
+  --primary-600: var(--custom-primary, #2563eb);
+  --primary-50: color-mix(in srgb, var(--custom-primary, #2563eb) 20%, transparent);
+  --on-primary: #06101f;
+  --accent: color-mix(in srgb, var(--custom-accent, #0d9488) 66%, #fff);
+  --accent-600: var(--custom-accent, #0d9488);
+  --accent-50: color-mix(in srgb, var(--custom-accent, #0d9488) 18%, transparent);
+  --ring: color-mix(in srgb, var(--custom-primary, #2563eb) 50%, transparent);
+  --brand-1: color-mix(in srgb, var(--custom-primary, #2563eb) 45%, #0f172a);
+  --brand-2: var(--custom-primary, #2563eb);
+  --brand-3: var(--custom-accent, #0d9488);
+}
+
+/* ---------------------------------------------------------------------------
+   Fontes locais (embutidas via @fontsource-variable — sem rede)
+   --------------------------------------------------------------------------- */
+[data-font="plus-jakarta"] {
+  --app-font-sans: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+[data-font="dm-sans"] {
+  --app-font-sans: "DM Sans Variable", "DM Sans", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+   Raio, densidade e movimento
+   --------------------------------------------------------------------------- */
+[data-radius="sm"] {
+  --radius: 12px;
+  --r-sm: 8px;
+  --radius-control: 8px;
+}
+[data-radius="lg"] {
+  --radius: 24px;
+  --r-sm: 16px;
+  --radius-control: 16px;
+}
+[data-density="compact"] {
+  --field-h: 36px;
+  --btn-h-sm: 28px;
+  --btn-h-md: 34px;
+  --btn-h-lg: 38px;
+  --page-pad: 16px;
+  --row-py: 5px;
+}
+
+[data-motion="off"] *,
+[data-motion="off"] *::before,
+[data-motion="off"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-600: var(--primary-600);
+  --color-primary-50: var(--primary-50);
+  --color-on-primary: var(--on-primary);
+  --color-accent: var(--accent);
+  --color-accent-600: var(--accent-600);
+  --color-accent-50: var(--accent-50);
+  --color-danger: var(--danger);
+  --color-danger-600: var(--danger-600);
+  --color-danger-50: var(--danger-50);
+  --color-danger-border: var(--danger-border);
+  --color-success: var(--success);
+  --color-success-50: var(--success-50);
+  --color-warning: var(--warning);
+  --color-warning-50: var(--warning-50);
+  --color-warning-border: var(--warning-border);
+  --radius-card: var(--radius);
+  --font-sans: var(--app-font-sans);
+}
+
+/* ---------------------------------------------------------------------------
+   Base
+   --------------------------------------------------------------------------- */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--app-font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow: hidden;
+  user-select: none;
+}
+
+input,
+textarea,
+select,
+[data-selectable] {
+  user-select: text;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Transição de tema (View Transition API) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 220ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+:root[data-motion="off"]::view-transition-old(root),
+:root[data-motion="off"]::view-transition-new(root) {
+  animation: none;
+}
+
+/* Fundo com halos suaves (usado em login/wizard e no shell) */
+.auth-backdrop {
+  background:
+    radial-gradient(1100px 620px at 12% -10%, var(--bg-glow-1), transparent 60%),
+    radial-gradient(900px 560px at 105% 110%, var(--bg-glow-2), transparent 55%),
+    var(--bg);
+}
+
+.brand-panel {
+  background:
+    radial-gradient(720px 420px at 18% 8%, rgba(255, 255, 255, 0.22), transparent 62%),
+    radial-gradient(560px 420px at 96% 96%, rgba(45, 212, 191, 0.32), transparent 60%),
+    linear-gradient(152deg, var(--brand-1) 0%, var(--brand-2) 46%, var(--brand-3) 100%);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+}
+
+.glass {
+  background: color-mix(in srgb, var(--surface) 78%, transparent);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid color-mix(in srgb, var(--border) 80%, transparent);
+}
+
+.hairline {
+  border-color: var(--border);
+}
+
+/* Utilitários de densidade (tabelas, cabeçalhos e páginas) */
+.page-pad {
+  padding-left: var(--page-pad);
+  padding-right: var(--page-pad);
+}
+.cell-y {
+  padding-top: var(--row-py);
+  padding-bottom: var(--row-py);
+}
+
+/* Scrollbars discretas */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--muted) 35%, transparent) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--muted) 30%, transparent);
+  border-radius: 999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Foco acessível */
+:where(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Barra de progresso dos toasts */
+@keyframes toast-progress {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+.toast-progress {
+  transform-origin: left;
+  animation: toast-progress 4.6s linear forwards;
+}
+
+/* Brilho suave para skeleton */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--muted) 14%, transparent);
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--surface) 70%, transparent), transparent);
+  animation: shimmer 1.4s infinite;
+}
+
+/* Acessibilidade: respeita preferência do Windows por menos movimento */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

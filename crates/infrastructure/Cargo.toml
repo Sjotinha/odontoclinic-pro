@@ -1,0 +1,34 @@
+[package]
+name = "odontoclinic-infrastructure"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+
+[lib]
+name = "odontoclinic_infrastructure"
+path = "src/lib.rs"
+
+[dependencies]
+odontoclinic-domain = { path = "../domain" }
+odontoclinic-application = { path = "../application" }
+odontoclinic-shared = { path = "../shared" }
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+rusqlite.workspace = true
+sha2.workspace = true
+hex.workspace = true
+zeroize.workspace = true
+parking_lot.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+base64 = "0.22"
