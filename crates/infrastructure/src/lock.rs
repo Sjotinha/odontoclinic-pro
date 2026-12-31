@@ -292,11 +292,20 @@ mod imp {
     }
 
     impl InstanceLock {
+        // `File::try_lock` é estável desde o Rust 1.89. Este fallback só é compilado fora do
+        // Windows (desenvolvimento/CI em Linux e macOS com toolchain stable); o alvo principal
+        // do produto, Windows, usa o módulo `imp` acima e não depende deste caminho.
+        #[allow(clippy::incompatible_msrv)]
         pub fn acquire(_base_dir: &Path, lock_file: &Path) -> AppResult<Self> {
             if let Some(parent) = lock_file.parent() {
                 std::fs::create_dir_all(parent)?;
             }
-            let file = OpenOptions::new().create(true).read(true).write(true).open(lock_file)?;
+            let file = OpenOptions::new()
+                .create(true)
+                .read(true)
+                .write(true)
+                .truncate(false)
+                .open(lock_file)?;
             file.try_lock().map_err(|_| {
                 AppError::new(
                     codes::INSTANCE_LOCKED,
